@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Rupa Madagala — Electronics & Communication Engineering Student specializing in Embedded Systems, Internet of Things, FPGA Design, and Digital VLSI."
+  />
+  <meta name="theme-color" content="#0A192F" />
+  <title>Rupa Madagala | Electronics &amp; Communication Engineering Portfolio</title>
+
+  <!-- Inline SVG Favicon (no external asset dependency) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230A192F'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,-apple-system,sans-serif' font-size='26' font-weight='700' fill='%23FFFFFF'%3ERM%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Typography: Plus Jakarta Sans & JetBrains Mono with Apple/System fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Accessibility Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Rupa Madagala Home">
+        <span class="brand-mark" aria-hidden="true">RM</span>
+        <span class="brand-text">
+          <span class="brand-name">Rupa Madagala</span>
+          <span class="brand-sub">ECE Portfolio</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation with Animated Sliding Indicator -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list" id="nav-list">
+          <li class="nav-indicator" id="nav-indicator" aria-hidden="true"></li>
+          <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#experience" class="nav-link" data-section="experience">Credentials</a></li>
+          <li><a href="#resume" class="nav-link" data-section="resume">Resume</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Get in Touch</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-backdrop" id="mobile-nav-backdrop" hidden></div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#hero" class="mobile-nav-link" data-section="hero">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-section="about">About Me</a></li>
+        <li><a href="#skills" class="mobile-nav-link" data-section="skills">Technical Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#experience" class="mobile-nav-link" data-section="experience">Experience &amp; Certifications</a></li>
+        <li><a href="#resume" class="mobile-nav-link" data-section="resume">Resume</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <div class="mobile-nav-footer">
+        <a href="mailto:rupamadagala18@gmail.com" class="mobile-contact-pill">rupamadagala18@gmail.com</a>
+        <div class="mobile-socials">
+          <a
+            href="https://github.com/rupamadagala18-collab"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub Profile"
+          >GitHub</a>
+          <a
+            href="https://www.linkedin.com/in/rupa-madagala-81739436a?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn Profile"
+          >LinkedIn</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero section" id="hero" aria-labelledby="hero-title">
+      <!-- Ambient Animated Background Elements -->
+      <div class="hero-bg" aria-hidden="true">
+        <div class="bg-orb orb-1"></div>
+        <div class="bg-orb orb-2"></div>
+        <div class="bg-grid"></div>
+        <svg class="circuit-float circuit-float-1" viewBox="0 0 180 180" fill="none">
+          <path d="M20 40H70L95 65H155" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M20 115H60L85 90H145" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <circle cx="20" cy="40" r="4" fill="currentColor" />
+          <circle cx="155" cy="65" r="4" fill="currentColor" />
+          <circle cx="20" cy="115" r="4" fill="currentColor" />
+          <circle cx="145" cy="90" r="4" fill="currentColor" />
+          <rect x="78" y="45" width="24" height="24" rx="5" stroke="currentColor" stroke-width="1.5" />
+        </svg>
+        <svg class="circuit-float circuit-float-2" viewBox="0 0 160 160" fill="none">
+          <rect x="44" y="44" width="72" height="72" rx="12" stroke="currentColor" stroke-width="1.5" />
+          <path d="M62 24V44M98 24V44M62 116V136M98 116V136M24 62H44M24 98H44M116 62H136M116 98H136" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <rect x="64" y="64" width="32" height="32" rx="6" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.5" />
+        </svg>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badges">
+            <span class="location-pill">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11Z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+              Vizianagaram, Andhra Pradesh
+            </span>
+          </div>
+
+          <p class="hero-eyebrow">Hello, I'm</p>
+          <h1 class="hero-title" id="hero-title">Rupa Madagala</h1>
+          <h2 class="hero-headline">Electronics &amp; Communication Engineering Student</h2>
+
+          <div class="typing-row" aria-live="polite">
+            <span class="typing-prefix">Focused on</span>
+            <span class="typing-wrapper">
+              <span class="typing-text" id="typing-text">Embedded Systems</span>
+              <span class="typing-cursor" aria-hidden="true"></span>
+            </span>
+          </div>
+
+          <p class="hero-description">
+            Designing reliable hardware-software systems from silicon logic to connected edge devices.
+            Pursuing B.Tech in Electronics &amp; Communication Engineering with a strong foundation in
+            microcontroller architectures, FPGA hardware design, IoT networks, and Digital VLSI.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary btn-animated">
+              <span>View Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#resume" class="btn btn-secondary btn-animated">
+              <span>View Resume</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="8" y1="13" x2="16" y2="13" />
+                <line x1="8" y1="17" x2="13" y2="17" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary btn-animated">
+              <span>Contact Me</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-quick-links">
+            <a
+              href="https://github.com/rupamadagala18-collab"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-1.05-.01-1.91-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.27 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z" />
+              </svg>
+              GitHub
+            </a>
+            <a
+              href="https://www.linkedin.com/in/rupa-madagala-81739436a?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+              </svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Professional Profile Photo Card -->
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="profile-frame">
+            <div class="profile-glow" aria-hidden="true"></div>
+            <img
+              src="assets/rupa-madagala.jpg"
+              alt="Portrait of Rupa Madagala, Electronics and Communication Engineering student"
+              class="profile-photo"
+              loading="eager"
+              decoding="async"
+            />
+
+            <!-- Floating Glassmorphic Spec Cards -->
+            <div class="floating-badge badge-top" aria-hidden="true">
+              <span class="badge-dot"></span>
+              <span>B.Tech ECE &middot; 2028</span>
+            </div>
+
+            <div class="floating-badge badge-bottom" aria-hidden="true">
+              <span class="badge-icon-chip">VLSI / FPGA</span>
+              <span class="badge-caption">ESP32 &amp; IoT Systems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section class="about section section-alt" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title" id="about-title">Bridging Silicon Architecture &amp; Connected Hardware</h2>
+          <p class="section-subtitle">
+            Academic foundation, core engineering focus, and a commitment to purposeful hardware design.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card about-narrative glass-card reveal">
+            <h3>Electronics &amp; Communication Engineering</h3>
+            <p>
+              I am <strong>Rupa Madagala</strong>, a B.Tech Electronics and Communication Engineering
+              student at <strong>Centurion University of Technology and Management</strong> with a current
+              <strong>CGPA of 8.5</strong> and an expected graduation in <strong>2028</strong>.
+            </p>
+            <p>
+              My engineering journey centers on building intelligent, dependable hardware systems—combining
+              <strong>Embedded Systems</strong> and <strong>Internet of Things (IoT)</strong> sensing nodes with
+              high-reliability <strong>FPGA</strong> logic and <strong>Digital VLSI</strong> design principles.
+            </p>
+            <p>
+              From ESP32-powered environmental monitoring and smart infrastructure prototypes to 1K LUT FPGA
+              robotics and distributed fire-response networks, I enjoy turning circuit concepts and code into
+              practical real-world systems.
+            </p>
+
+            <div class="about-focus-pills" aria-label="Core Focus Areas">
+              <span class="focus-pill">Embedded Systems</span>
+              <span class="focus-pill">Internet of Things (IoT)</span>
+              <span class="focus-pill">FPGA Design</span>
+              <span class="focus-pill">Digital VLSI</span>
+            </div>
+          </div>
+
+          <div class="about-metrics reveal" data-delay="100">
+            <div class="metric-card metric-highlight">
+              <span class="metric-label">Academic Standing</span>
+              <div class="metric-value">8.5 <span class="metric-unit">/ 10 CGPA</span></div>
+              <p class="metric-note">B.Tech Electronics &amp; Communication Engineering</p>
+            </div>
+
+            <div class="metric-card">
+              <span class="metric-label">Institution</span>
+              <div class="metric-value-sm">Centurion University of Technology and Management</div>
+              <p class="metric-note">Expected Graduation: 2028</p>
+            </div>
+
+            <div class="metric-row">
+              <div class="metric-card compact">
+                <span class="metric-label">Based In</span>
+                <div class="metric-value-xs">Vizianagaram, AP</div>
+              </div>
+              <div class="metric-card compact">
+                <span class="metric-label">Domain</span>
+                <div class="metric-value-xs">Hardware &amp; Software</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TECHNICAL SKILLS SECTION ==================== -->
+    <section class="skills section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Technical Skills</span>
+          <h2 class="section-title" id="skills-title">Hardware, Firmware &amp; Software Stack</h2>
+          <p class="section-subtitle">
+            Core tools and technologies across VLSI, FPGA, microcontrollers, programming languages, and web development.
+          </p>
+        </div>
+
+        <!-- Skill Category Filters -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+            All Skills (13)
+          </button>
+          <button type="button" class="filter-btn" data-filter="hardware" role="tab" aria-selected="false">
+            Hardware &amp; IoT
+          </button>
+          <button type="button" class="filter-btn" data-filter="programming" role="tab" aria-selected="false">
+            Programming &amp; Data
+          </button>
+          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">
+            Web Technologies
+          </button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- 1. Digital VLSI -->
+          <article class="skill-card reveal" data-category="hardware">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="7" y="7" width="10" height="10" rx="2" />
+                <path d="M9 2v5M15 2v5M9 17v5M15 17v5M2 9h5M2 15h5M17 9h5M17 15h5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-cat">Silicon &amp; Logic</span>
+              <h3>Digital VLSI</h3>
+              <p>Combinational &amp; sequential digital logic, IC fundamentals, and RTL design concepts.</p>
+            </div>
+          </article>
+
+          <!-- 2. Embedded Systems -->
+          <article class="skill-card reveal" data-category="hardware">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="4" y="4" width="16" height="16" rx="3" />
+                <circle cx="9" cy="9" r="1.5" fill="currentColor" />
+                <path d="M13 9h3M8 15h8M12 12v3" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-cat">Firmware &amp; Control</span>
+              <h3>Embedded Systems</h3>
+              <p>Microcontroller interfacing, sensor acquisition, actuator control, and real-time loops.</p>
+            </div>
+          </article>
+
+          <!-- 3. FPGA -->
+          <article class="skill-card reveal" data-category="hardware">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 6h16M4 12h16M4 18h16M8 3v18M16 3v18" stroke-linecap="round" />
+                <rect x="8" y="8" width="8" height="8" rx="1.5" fill="currentColor" fill-opacity="0.16" />
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-cat">Reconfigurable Logic</span>
+              <h3>FPGA</h3>
+              <p>LUT-based digital hardware implementation, deterministic control logic, and synthesis.</p>
+            </div>
+          </article>
+
+          <!-- 4. ESP32 -->
+          <article class="skill-card reveal" data-category="hardware">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01" stroke-linecap="round" />
+                <rect x="6" y="4" width="12" height="6" rx="1.5" />
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-cat">Wireless MCU</span>
+              <h3>ESP32</h3>
+              <p>Wi-Fi/BLE connected nodes, GPIO/ADC peripheral integration, and smart edge automation.</p>
+            </div>
+          </article>
+
+          <!-- 5. IoT -->
+          <article class="skill-card reveal" data-category="hardware">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="3" />
+                <circle cx="5" cy="6" r="2" />
+                <circle cx="19" cy="6" r="2" />
+                <circle cx="5" cy="18" r="2" />
+                <circle cx="19" cy="18" r="2" />
+                <path d="M6.7 7.3 9.8 10.2M17.3 7.3l-3.1 2.9M6.7 16.7l3.1-2.9M17.3 16.7l-3.1-2.9" />
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-cat">Connected Systems</span>
+              <h3>IoT</h3>
+              <p>Distributed telemetry, sensor networks, automated alerts, and smart monitoring systems.</p>
+            </div>
+          </article>
+
+          <!-- 6. C -->
+          <article class="skill-card reveal" data-category="programming">
+            <div class="skill-icon" aria-hidden="true">
+              <span class="skill-glyph">C</span>
+            </div>
+            <div class="skill-info">
+              <span class="skill-cat">Systems Language</span>
+              <h3>C</h3>
+              <p>Low-level embedded programming, memory awareness, bitwise control, and algorithms.</p>
+            </div>
+          </article>
+
+          <!-- 7. C++ -->
+          <article class="skill-card reveal" data-category="programming">
+            <div class="skill-icon" aria-hidden="true">
+              <span class="skill-glyph">C++</span>
+            </div>
+            <div class="skill-info">
+              <span class="skill-cat">Object-Oriented</span>
+              <h3>C++</h3>
+              <p>Modular embedded firmware, object-oriented design, and problem solving.</p>
+            </div>
+          </article>
+
+          <!-- 8. Java -->
+          <article class="skill-card reveal" data-category="programming">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M17 8h1a3 3 0 0 1 0 6h-1M5 8h12v7a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V8Z" />
+                <path d="M8 3c0 1.5 1.5 1.5 1.5 3M12 3c0 1.5 1.5 1.5 1.5 3" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-cat">Core Programming</span>
+              <h3>Java</h3>
+              <p>Object-oriented programming, data structures, and structured application logic.</p>
+            </div>
+          </article>
+
+          <!-- 9. Python -->
+          <article class="skill-card reveal" data-category="programming">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 3c-3.5 0-4 1.8-4 3.5V9h5v1H7.5C5.2 10 4 11.4 4 14s1.2 4 3.5 4H9v-2.2c0-1.6 1.3-2.8 3-2.8h4.2c1.6 0 2.8-1.1 2.8-2.8V6.5C19 4.5 16.8 3 12 3Z" />
+                <path d="M12 21c3.5 0 4-1.8 4-3.5V15h-5v-1h5.5c2.3 0 3.5-1.4 3.5-4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-cat">Scripting &amp; AI</span>
+              <h3>Python</h3>
+              <p>Rapid prototyping, automation scripts, data handling, and AI-assisted workflows.</p>
+            </div>
+          </article>
+
+          <!-- 10. SQL -->
+          <article class="skill-card reveal" data-category="programming">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                <ellipse cx="12" cy="6" rx="7" ry="3" />
+                <path d="M5 6v6c0 1.66 3.13 3 7 3s7-1.34 7-3V6" />
+                <path d="M5 12v6c0 1.66 3.13 3 7 3s7-1.34 7-3v-6" />
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-cat">Data Storage</span>
+              <h3>SQL</h3>
+              <p>Relational schema modeling, structured queries, and telemetry logging support.</p>
+            </div>
+          </article>
+
+          <!-- 11. HTML -->
+          <article class="skill-card reveal" data-category="web">
+            <div class="skill-icon" aria-hidden="true">
+              <span class="skill-glyph">&lt;/&gt;</span>
+            </div>
+            <div class="skill-info">
+              <span class="skill-cat">Web Structure</span>
+              <h3>HTML</h3>
+              <p>Semantic HTML5 markup, accessible document structure, and responsive forms.</p>
+            </div>
+          </article>
+
+          <!-- 12. CSS -->
+          <article class="skill-card reveal" data-category="web">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 5h16l-1.5 13L12 20l-6.5-2L4 5Z" />
+                <path d="M8.5 9.5h7l-.5 4.5-3 1-3-1" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-cat">UI Styling</span>
+              <h3>CSS</h3>
+              <p>Modern CSS3 layouts, Flexbox, Grid, custom properties, and fluid animations.</p>
+            </div>
+          </article>
+
+          <!-- 13. JavaScript -->
+          <article class="skill-card reveal" data-category="web">
+            <div class="skill-icon" aria-hidden="true">
+              <span class="skill-glyph">JS</span>
+            </div>
+            <div class="skill-info">
+              <span class="skill-cat">Web Interactivity</span>
+              <h3>JavaScript</h3>
+              <p>DOM manipulation, asynchronous interfaces, interactive dashboards, and validation.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="projects section section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Featured Engineering Work</span>
+          <h2 class="section-title" id="projects-title">Projects &amp; Hardware Prototypes</h2>
+          <p class="section-subtitle">
+            Hands-on embedded, FPGA, and IoT systems built around real-time sensing, automation, and safety.
+          </p>
+        </div>
+
+        <!-- Project Cards Grid -->
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal" data-project="warehouse">
+            <div class="project-card-top">
+              <span class="project-index">01</span>
+              <span class="project-domain-badge">IoT &amp; Monitoring</span>
+            </div>
+            <h3 class="project-title">Smart Warehouse Monitoring System Using ESP32</h3>
+            <p class="project-summary">
+              Connected environmental and safety monitoring solution built on the ESP32 microcontroller to track
+              critical storage conditions and alert operators to threshold anomalies in real time.
+            </p>
+            <div class="project-tags">
+              <span>ESP32</span>
+              <span>IoT</span>
+              <span>Embedded C/C++</span>
+              <span>Sensors</span>
+            </div>
+            <div class="project-card-actions">
+              <button type="button" class="btn btn-sm btn-primary open-project-modal" data-project-id="warehouse">
+                Inspect Details
+              </button>
+              <a href="#detail-warehouse" class="project-anchor-link">Read Architecture &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-project="fpga-robot" data-delay="80">
+            <div class="project-card-top">
+              <span class="project-index">02</span>
+              <span class="project-domain-badge">FPGA &amp; Robotics</span>
+            </div>
+            <h3 class="project-title">Fire Fighting Robot Using 1K LUT FPGA</h3>
+            <p class="project-summary">
+              Autonomous fire-detection and suppression robot powered by deterministic digital logic implemented
+              within a compact 1K LUT FPGA architecture for rapid sensor-to-actuator response.
+            </p>
+            <div class="project-tags">
+              <span>1K LUT FPGA</span>
+              <span>Digital Logic</span>
+              <span>Embedded Control</span>
+              <span>Robotics</span>
+            </div>
+            <div class="project-card-actions">
+              <button type="button" class="btn btn-sm btn-primary open-project-modal" data-project-id="fpga-robot">
+                Inspect Details
+              </button>
+              <a href="#detail-fpga-robot" class="project-anchor-link">Read Architecture &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-project="firetrace" data-delay="120">
+            <div class="project-card-top">
+              <span class="project-index">03</span>
+              <span class="project-domain-badge">Distributed Safety</span>
+            </div>
+            <h3 class="project-title">FIRETRACE – Intelligent Distributed Fire Intelligence and Emergency Response Network</h3>
+            <p class="project-summary">
+              Multi-node fire intelligence network designed to detect thermal or smoke anomalies across zones,
+              coordinate distributed alerts, and accelerate emergency response visibility.
+            </p>
+            <div class="project-tags">
+              <span>IoT Network</span>
+              <span>ESP32</span>
+              <span>Embedded Systems</span>
+              <span>Emergency Alerting</span>
+            </div>
+            <div class="project-card-actions">
+              <button type="button" class="btn btn-sm btn-primary open-project-modal" data-project-id="firetrace">
+                Inspect Details
+              </button>
+              <a href="#detail-firetrace" class="project-anchor-link">Read Architecture &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" data-project="street-light" data-delay="160">
+            <div class="project-card-top">
+              <span class="project-index">04</span>
+              <span class="project-domain-badge">Smart Infrastructure</span>
+            </div>
+            <h3 class="project-title">Smart Street Light Using ESP32</h3>
+            <p class="project-summary">
+              Energy-efficient automated street lighting controller leveraging ESP32 sensing and adaptive switching
+              to reduce unnecessary power consumption while maintaining roadway visibility.
+            </p>
+            <div class="project-tags">
+              <span>ESP32</span>
+              <span>Embedded C</span>
+              <span>Automation</span>
+              <span>IoT</span>
+            </div>
+            <div class="project-card-actions">
+              <button type="button" class="btn btn-sm btn-primary open-project-modal" data-project-id="street-light">
+                Inspect Details
+              </button>
+              <a href="#detail-street-light" class="project-anchor-link">Read Architecture &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Dedicated Project Detail Sections -->
+        <div class="project-details-wrapper reveal" id="project-details">
+          <div class="details-header">
+            <span class="section-tag">Project Deep-Dives</span>
+            <h3>Dedicated Project Specifications</h3>
+            <p>Select a tab or jump directly to examine the system focus, hardware/software stack, and workflow of each project.</p>
+          </div>
+
+          <div class="detail-tabs" role="tablist" aria-label="Select project specification">
+            <button type="button" class="detail-tab active" data-detail-target="detail-warehouse" role="tab" aria-selected="true">
+              01 &middot; Smart Warehouse
+            </button>
+            <button type="button" class="detail-tab" data-detail-target="detail-fpga-robot" role="tab" aria-selected="false">
+              02 &middot; 1K LUT FPGA Robot
+            </button>
+            <button type="button" class="detail-tab" data-detail-target="detail-firetrace" role="tab" aria-selected="false">
+              03 &middot; FIRETRACE Network
+            </button>
+            <button type="button" class="detail-tab" data-detail-target="detail-street-light" role="tab" aria-selected="false">
+              04 &middot; Smart Street Light
+            </button>
+          </div>
+
+          <!-- Detail Section 1 -->
+          <article class="detail-panel active" id="detail-warehouse" role="tabpanel">
+            <div class="detail-panel-grid">
+              <div class="detail-main">
+                <span class="detail-badge">Project 01 &middot; ESP32 &amp; IoT</span>
+                <h4>Smart Warehouse Monitoring System Using ESP32</h4>
+                <p>
+                  Warehouses storing sensitive inventory require continuous visibility into ambient conditions and
+                  hazard indicators. This system uses the ESP32's integrated Wi-Fi and multi-channel I/O to sample
+                  environmental sensors, evaluate threshold conditions locally, and transmit real-time status updates
+                  for remote supervision.
+                </p>
+                <ul class="detail-list">
+                  <li>Continuous sensor polling and local condition checks on ESP32 firmware.</li>
+                  <li>Wireless telemetry transmission for real-time status monitoring and anomaly alerts.</li>
+                  <li>Modular node design adaptable to multiple storage racks or zones.</li>
+                </ul>
+              </div>
+              <aside class="detail-specs">
+                <h5>Technical Profile</h5>
+                <dl class="spec-list">
+                  <div>
+                    <dt>Controller</dt>
+                    <dd>ESP32 Microcontroller</dd>
+                  </div>
+                  <div>
+                    <dt>Domain</dt>
+                    <dd>Embedded Systems &amp; IoT</dd>
+                  </div>
+                  <div>
+                    <dt>Core Focus</dt>
+                    <dd>Condition Sensing &amp; Telemetry</dd>
+                  </div>
+                  <div>
+                    <dt>Languages</dt>
+                    <dd>Embedded C / C++</dd>
+                  </div>
+                </dl>
+              </aside>
+            </div>
+          </article>
+
+          <!-- Detail Section 2 -->
+          <article class="detail-panel" id="detail-fpga-robot" role="tabpanel" hidden>
+            <div class="detail-panel-grid">
+              <div class="detail-main">
+                <span class="detail-badge">Project 02 &middot; FPGA Hardware Design</span>
+                <h4>Fire Fighting Robot Using 1K LUT FPGA</h4>
+                <p>
+                  Built around a resource-constrained 1K Look-Up Table (LUT) FPGA fabric, this project demonstrates
+                  how compact digital hardware logic can drive autonomous robotic behavior. Instead of relying on
+                  sequential software polling, parallel state-machine logic reads detection inputs and coordinates
+                  navigation and suppression actuators with deterministic timing.
+                </p>
+                <ul class="detail-list">
+                  <li>Resource-optimized hardware state machine fitting within a 1K LUT FPGA budget.</li>
+                  <li>Parallel processing of fire-detection inputs and motor/actuator control signals.</li>
+                  <li>Deterministic hardware response tailored for rapid hazard mitigation.</li>
+                </ul>
+              </div>
+              <aside class="detail-specs">
+                <h5>Technical Profile</h5>
+                <dl class="spec-list">
+                  <div>
+                    <dt>Platform</dt>
+                    <dd>1K LUT FPGA Architecture</dd>
+                  </div>
+                  <div>
+                    <dt>Domain</dt>
+                    <dd>FPGA Design &amp; Digital Logic</dd>
+                  </div>
+                  <div>
+                    <dt>Core Focus</dt>
+                    <dd>Autonomous Detection &amp; Control</dd>
+                  </div>
+                  <div>
+                    <dt>Design Constraint</dt>
+                    <dd>Compact LUT Resource Optimization</dd>
+                  </div>
+                </dl>
+              </aside>
+            </div>
+          </article>
+
+          <!-- Detail Section 3 -->
+          <article class="detail-panel" id="detail-firetrace" role="tabpanel" hidden>
+            <div class="detail-panel-grid">
+              <div class="detail-main">
+                <span class="detail-badge">Project 03 &middot; Distributed IoT Safety</span>
+                <h4>FIRETRACE – Intelligent Distributed Fire Intelligence and Emergency Response Network</h4>
+                <p>
+                  FIRETRACE is designed as a multi-point fire intelligence architecture rather than an isolated alarm.
+                  Distributed sensing nodes monitor local environments, correlate readings across zones, and relay
+                  structured emergency notifications so responders gain faster situational awareness when an incident
+                  begins.
+                </p>
+                <ul class="detail-list">
+                  <li>Distributed multi-node sensing architecture for zone-level hazard localization.</li>
+                  <li>Intelligent alert routing to reduce blind spots in multi-room or campus layouts.</li>
+                  <li>Embedded edge processing paired with connected emergency response visibility.</li>
+                </ul>
+              </div>
+              <aside class="detail-specs">
+                <h5>Technical Profile</h5>
+                <dl class="spec-list">
+                  <div>
+                    <dt>Architecture</dt>
+                    <dd>Distributed Multi-Node Network</dd>
+                  </div>
+                  <div>
+                    <dt>Domain</dt>
+                    <dd>IoT &amp; Embedded Intelligence</dd>
+                  </div>
+                  <div>
+                    <dt>Core Focus</dt>
+                    <dd>Fire Detection &amp; Emergency Response</dd>
+                  </div>
+                  <div>
+                    <dt>Stack</dt>
+                    <dd>ESP32, Sensors, C/C++, Web UI</dd>
+                  </div>
+                </dl>
+              </aside>
+            </div>
+          </article>
+
+          <!-- Detail Section 4 -->
+          <article class="detail-panel" id="detail-street-light" role="tabpanel" hidden>
+            <div class="detail-panel-grid">
+              <div class="detail-main">
+                <span class="detail-badge">Project 04 &middot; Smart Energy Automation</span>
+                <h4>Smart Street Light Using ESP32</h4>
+                <p>
+                  Conventional street lighting wastes power when operating at fixed schedules regardless of ambient
+                  conditions or traffic presence. Using an ESP32 controller, this system automates illumination based
+                  on real-time light and presence sensing while supporting remote status monitoring.
+                </p>
+                <ul class="detail-list">
+                  <li>Automated switching logic driven by ambient light and motion/presence inputs.</li>
+                  <li>ESP32-based control enabling wireless diagnostics and energy-conscious scheduling.</li>
+                  <li>Designed for scalable deployment along campus or municipal pathways.</li>
+                </ul>
+              </div>
+              <aside class="detail-specs">
+                <h5>Technical Profile</h5>
+                <dl class="spec-list">
+                  <div>
+                    <dt>Controller</dt>
+                    <dd>ESP32</dd>
+                  </div>
+                  <div>
+                    <dt>Domain</dt>
+                    <dd>Smart Infrastructure &amp; IoT</dd>
+                  </div>
+                  <div>
+                    <dt>Core Focus</dt>
+                    <dd>Automated Lighting &amp; Power Saving</dd>
+                  </div>
+                  <div>
+                    <dt>Languages</dt>
+                    <dd>Embedded C / C++</dd>
+                  </div>
+                </dl>
+              </aside>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE & CERTIFICATIONS SECTION ==================== -->
+    <section class="experience section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Experience &amp; Certifications</span>
+          <h2 class="section-title" id="experience-title">Training, Recognition &amp; Credentials</h2>
+          <p class="section-subtitle">
+            Technical training, hardware expo recognition, specialized workshops, and verified coursework.
+          </p>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- 1. 4th Prize – E-KRITI -->
+          <article class="credential-card credential-award reveal">
+            <div class="credential-header">
+              <span class="credential-type type-award">Competition Recognition</span>
+              <span class="credential-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z" />
+                  <path d="M7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3" />
+                </svg>
+              </span>
+            </div>
+            <h3>4th Prize &ndash; E-KRITI IoT and AI Hardware Expo</h3>
+            <p class="credential-org">Andhra University &middot; 29 August 2026</p>
+            <p class="credential-desc">
+              Recognized at the E-KRITI IoT and AI Hardware Expo hosted by Andhra University for practical hardware
+              innovation and prototype demonstration.
+            </p>
+          </article>
+
+          <!-- 2. Offline VLSI Training – ART Genesys -->
+          <article class="credential-card reveal" data-delay="60">
+            <div class="credential-header">
+              <span class="credential-type type-training">Hands-on Training</span>
+              <span class="credential-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="7" y="7" width="10" height="10" rx="2" />
+                  <path d="M9 2v5M15 2v5M9 17v5M15 17v5M2 9h5M2 15h5M17 9h5M17 15h5" stroke-linecap="round" />
+                </svg>
+              </span>
+            </div>
+            <h3>Offline VLSI Training</h3>
+            <p class="credential-org">ART Genesys</p>
+            <p class="credential-desc">
+              In-person technical training covering Digital VLSI design concepts, logic implementation, and
+              semiconductor design workflows.
+            </p>
+          </article>
+
+          <!-- 3. AI-Driven Embedded Systems Workshop -->
+          <article class="credential-card reveal" data-delay="120">
+            <div class="credential-header">
+              <span class="credential-type type-workshop">Technical Workshop</span>
+              <span class="credential-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="4" y="4" width="16" height="16" rx="3" />
+                  <path d="M9 9h6v6H9z" />
+                </svg>
+              </span>
+            </div>
+            <h3>AI-Driven Embedded Systems Workshop</h3>
+            <p class="credential-org">Three-Day Workshop</p>
+            <p class="credential-desc">
+              Three-day workshop exploring the integration of intelligent decision-making and edge AI concepts into
+              embedded hardware platforms.
+            </p>
+          </article>
+
+          <!-- 4. Java Course – GeeksforGeeks -->
+          <article class="credential-card reveal" data-delay="160">
+            <div class="credential-header">
+              <span class="credential-type type-course">Programming Course</span>
+              <span class="credential-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M8 9l-3 3 3 3M16 9l3 3-3 3M13 7l-2 10" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </div>
+            <h3>Java Course</h3>
+            <p class="credential-org">GeeksforGeeks</p>
+            <p class="credential-desc">
+              Structured coursework strengthening object-oriented programming fundamentals and problem solving in Java.
+            </p>
+          </article>
+
+          <!-- 5. Frontend Development – Next Wave -->
+          <article class="credential-card reveal" data-delay="200">
+            <div class="credential-header">
+              <span class="credential-type type-course">Web Development</span>
+              <span class="credential-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="4" width="18" height="16" rx="2.5" />
+                  <path d="M3 9h18" />
+                </svg>
+              </span>
+            </div>
+            <h3>Frontend Development</h3>
+            <p class="credential-org">Next Wave</p>
+            <p class="credential-desc">
+              Practical training in modern responsive frontend design with HTML, CSS, and interactive web interfaces.
+            </p>
+          </article>
+
+          <!-- 6. Certificate of Computer Education – A+ Grade -->
+          <article class="credential-card reveal" data-delay="240">
+            <div class="credential-header">
+              <span class="credential-type type-cert">A+ Grade Certification</span>
+              <span class="credential-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 15l-3.5 2 .7-3.9L6.4 10.3l3.9-.6L12 6.2l1.7 3.5 3.9.6-2.8 2.8.7 3.9L12 15Z" />
+                  <rect x="4" y="3" width="16" height="18" rx="2.5" />
+                </svg>
+              </span>
+            </div>
+            <h3>Certificate of Computer Education &ndash; A+ Grade</h3>
+            <p class="credential-org">Sun Bright Future Academy</p>
+            <p class="credential-desc">
+              Completed comprehensive coursework covering Typing, MS Office, C, and C++ at Sun Bright Future Academy,
+              achieving A+ Grade distinction.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESUME SECTION ==================== -->
+    <section class="resume section section-alt" id="resume" aria-labelledby="resume-title">
+      <div class="container">
+        <div class="resume-top-bar reveal">
+          <div class="section-header">
+            <span class="section-tag">Curriculum Vitae</span>
+            <h2 class="section-title" id="resume-title">Resume</h2>
+            <p class="section-subtitle">
+              Complete one-page engineering resume with print-ready PDF export.
+            </p>
+          </div>
+
+          <div class="resume-actions">
+            <button type="button" class="btn btn-primary btn-animated" id="print-resume-btn">
+              <span>Download / Print PDF</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+            </button>
+            <button type="button" class="btn btn-secondary" id="open-resume-modal-btn">
+              <span>Full-Screen View</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Embedded Resume Document Sheet -->
+        <article class="resume-sheet glass-card reveal" id="resume-sheet" aria-label="Resume of Rupa Madagala">
+          <header class="resume-doc-header">
+            <h3>RUPA MADAGALA</h3>
+            <p class="resume-doc-role">
+              Electronics and Communication Engineering | Embedded Systems | IoT | FPGA | Digital VLSI
+            </p>
+            <p class="resume-doc-meta">
+              Vizianagaram, Andhra Pradesh | Phone:
+              <a href="tel:+918179254764">8179254764</a> | Email:
+              <a href="mailto:rupamadagala18@gmail.com">rupamadagala18@gmail.com</a>
+            </p>
+          </header>
+
+          <div class="resume-doc-section">
+            <h4>PROFESSIONAL SUMMARY</h4>
+            <p>
+              Electronics and Communication Engineering student (B.Tech, CGPA 8.5, graduating 2028) with hands-on
+              project experience in ESP32-based IoT systems and FPGA-based hardware design, backed by practical
+              Digital VLSI training. Strong foundation in embedded systems, digital logic and programming in C, C++,
+              Java and Python. Seeking an entry-level opportunity in Embedded Systems, IoT, FPGA or VLSI design.
+            </p>
+          </div>
+
+          <div class="resume-doc-section">
+            <h4>EDUCATION</h4>
+            <div class="resume-entry">
+              <strong>Bachelor of Technology (B.Tech) in Electronics and Communication Engineering</strong>
+              <p>Centurion University of Technology and Management, Vizianagaram | Expected Graduation: 2028 | CGPA: 8.5</p>
+            </div>
+          </div>
+
+          <div class="resume-doc-section">
+            <h4>TECHNICAL SKILLS</h4>
+            <ul class="resume-skills-list">
+              <li><strong>Core Electronics:</strong> Digital VLSI, Embedded Systems, FPGA, Internet of Things (IoT)</li>
+              <li><strong>Hardware Platforms:</strong> ESP32, FPGA</li>
+              <li><strong>Programming Languages:</strong> Python, Java, C, C++</li>
+              <li><strong>Database:</strong> SQL</li>
+              <li><strong>Web Technologies:</strong> HTML, CSS, JavaScript</li>
+              <li><strong>Emerging Technologies:</strong> Generative AI, AI Workflows</li>
+            </ul>
+          </div>
+
+          <div class="resume-doc-section">
+            <h4>PROJECTS</h4>
+            <div class="resume-entry">
+              <strong>Smart Warehouse Monitoring System Using ESP32</strong>
+              <ul class="resume-bullets">
+                <li>Developed an ESP32-based embedded IoT system to monitor warehouse conditions in real time.</li>
+                <li>Integrated real-time monitoring with smart automation to support practical warehouse applications.</li>
+              </ul>
+            </div>
+
+            <div class="resume-entry">
+              <strong>Fire Fighting Robot Using 1K LUT FPGA</strong>
+              <ul class="resume-bullets">
+                <li>Designed an FPGA-based fire-fighting robot concept using a 1K LUT FPGA.</li>
+                <li>Applied digital logic design and hardware implementation concepts to build the robot's functionality.</li>
+              </ul>
+            </div>
+
+            <div class="resume-entry">
+              <strong>FIRETRACE &ndash; Intelligent, Distributed Fire Intelligence and Emergency Response Network</strong>
+              <ul class="resume-bullets">
+                <li>Contributed to an intelligent fire detection and emergency response network.</li>
+                <li>Focused on distributed monitoring to enable faster emergency response.</li>
+              </ul>
+            </div>
+
+            <div class="resume-entry">
+              <strong>Smart Street Light Using ESP32</strong>
+              <ul class="resume-bullets">
+                <li>Developed an IoT-based smart street lighting solution on the ESP32 platform.</li>
+                <li>Implemented automated lighting control to improve energy efficiency.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="resume-doc-section">
+            <h4>INTERNSHIP AND TRAINING</h4>
+            <div class="resume-entry">
+              <strong>Offline VLSI Training &ndash; ART Genesys</strong>
+              <ul class="resume-bullets">
+                <li>Completed practical, hands-on training in Digital VLSI design and hardware design fundamentals.</li>
+                <li>Gained working knowledge of VLSI design methodologies through hands-on learning.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="resume-doc-section">
+            <h4>CERTIFICATIONS AND ACHIEVEMENTS</h4>
+            <ul class="resume-bullets">
+              <li>4th Prize &ndash; E-KRITI: IoT and AI Hardware Expo, Andhra University (29 August 2026)</li>
+              <li>AI-Driven Embedded Systems &ndash; Three-Day Workshop</li>
+              <li>Java Course Completion Certificate &ndash; GeeksforGeeks</li>
+              <li>Frontend Development &ndash; Next Wave</li>
+              <li>Certificate of Computer Education (Typing, MS Office, C and C++; A+ Grade) &ndash; Sun Bright Future Academy</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title" id="contact-title">Let's Connect &amp; Collaborate</h2>
+          <p class="section-subtitle">
+            Open to hardware/embedded project collaborations, technical discussions, and engineering internships.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Information & Social Links -->
+          <div class="contact-info reveal">
+            <div class="contact-card glass-card">
+              <h3>Direct Channels</h3>
+              <p class="contact-lead">
+                Reach out directly via email or phone, or connect on GitHub and LinkedIn.
+              </p>
+
+              <div class="contact-items">
+                <div class="contact-item">
+                  <div class="contact-item-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                      <polyline points="22,6 12,13 2,6" />
+                    </svg>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label">Email</span>
+                    <a href="mailto:rupamadagala18@gmail.com" class="contact-value">rupamadagala18@gmail.com</a>
+                  </div>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    data-copy="rupamadagala18@gmail.com"
+                    aria-label="Copy email address"
+                  >Copy</button>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-item-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label">Phone</span>
+                    <a href="tel:+918179254764" class="contact-value">+91 8179254764</a>
+                  </div>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    data-copy="+91 8179254764"
+                    aria-label="Copy phone number"
+                  >Copy</button>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-item-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11Z" />
+                      <circle cx="12" cy="10" r="2.5" />
+                    </svg>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label">Location</span>
+                    <span class="contact-value">Vizianagaram, Andhra Pradesh</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="social-profiles">
+                <a
+                  href="https://www.linkedin.com/in/rupa-madagala-81739436a?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="profile-link-card"
+                >
+                  <span class="profile-link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                    </svg>
+                  </span>
+                  <span>
+                    <strong>LinkedIn Profile</strong>
+                    <small>Connect professionally &rarr;</small>
+                  </span>
+                </a>
+
+                <a
+                  href="https://github.com/rupamadagala18-collab"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="profile-link-card"
+                >
+                  <span class="profile-link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                      <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-1.05-.01-1.91-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.27 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z" />
+                    </svg>
+                  </span>
+                  <span>
+                    <strong>GitHub Profile</strong>
+                    <small>github.com/rupamadagala18-collab &rarr;</small>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Validated Contact Form -->
+          <div class="contact-form-wrap reveal" data-delay="100">
+            <form class="contact-form glass-card" id="contact-form" novalidate>
+              <h3>Send a Message</h3>
+              <p class="form-note">All fields are validated before composing your message.</p>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Full Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Email Address</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  placeholder="Project inquiry, internship, or collaboration"
+                  required
+                />
+                <span class="field-error" id="error-subject" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <div class="label-row">
+                  <label for="contact-message">Message</label>
+                  <span class="char-counter" id="char-counter">0 / 500</span>
+                </div>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  maxlength="500"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-animated btn-full">
+                  <span>Compose &amp; Send Message</span>
+                  <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">RM</span>
+        <div>
+          <strong>Rupa Madagala</strong>
+          <p>B.Tech ECE &middot; Vizianagaram, Andhra Pradesh</p>
+        </div>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Credentials</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Rupa Madagala. Built with HTML5, CSS3 &amp; Vanilla JavaScript.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT DETAIL MODAL ==================== -->
+  <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog glass-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
+        </svg>
+      </button>
+      <span class="detail-badge" id="modal-badge"></span>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-summary" id="modal-summary"></p>
+
+      <div class="modal-section">
+        <h4>Key Engineering Highlights</h4>
+        <ul class="detail-list" id="modal-highlights"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4>Technologies Used</h4>
+        <div class="project-tags" id="modal-tags"></div>
+      </div>
+
+      <div class="modal-footer">
+        <a href="#contact" class="btn btn-primary btn-sm" id="modal-contact-btn">Discuss This Project</a>
+        <button type="button" class="btn btn-secondary btn-sm" id="modal-done-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== RESUME FULL-SCREEN MODAL ==================== -->
+  <div class="modal-overlay" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+    <div class="modal-backdrop" id="resume-modal-backdrop"></div>
+    <div class="modal-dialog resume-modal-dialog glass-card">
+      <div class="resume-modal-bar">
+        <h3 id="resume-modal-title">Resume &ndash; Rupa Madagala</h3>
+        <div class="resume-modal-controls">
+          <button type="button" class="btn btn-primary btn-sm" id="modal-print-resume-btn">Download / Print PDF</button>
+          <button type="button" class="modal-close resume-modal-close" id="resume-modal-close" aria-label="Close resume view">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="resume-modal-body" id="resume-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
